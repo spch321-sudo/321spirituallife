@@ -61,3 +61,10 @@
 
 ## 2.2.10042159-…-fs1103（2026-11-03）
 - 畫線面板新增「複製」「分享」；小智全螢幕面板與字級（A）鈕（GXFS v2）
+
+## 多語言（2026-11 新增：한국어／日本語／Bahasa Indonesia／Cebuano）
+- 介面、課程地圖、大綱與背誦經文已翻譯：`lang-ko.json`、`lang-ja.json`、`lang-id.json`、`lang-ceb.json`（結構同 `lang-en.json`）。
+- 經文版本：韓 개역한글、日 口語訳、印尼 AYT（CC BY-NC 4.0）、宿霧 ULB（CC BY-SA 4.0）；使用時請保留出處標示。
+- 52 週課程內容**尚未翻譯**：目前載入 `en-s*.json` 作後備（`loadWeek`）；朗讀課程時改用英文聲音。翻完某語言的 `<l>-s1..s4.json` 後，在 `index.html` 的 `LNAT` 加上該語言即可啟用。
+- 小智與工具箱（GXA／XZ2）對新語言暫以英文介面運作，並依 `xzSystem` 指示以該語言回答。
+- 朗讀：ko-KR-InJoon／ja-JP-Keita／id-ID-Ardi；宿霧語暫用 fil-PH-Angelo（菲律賓語聲音）。
