@@ -65,6 +65,6 @@
 ## 多語言（2026-11 新增：한국어／日本語／Bahasa Indonesia／Cebuano）
 - 介面、課程地圖、大綱與背誦經文已翻譯：`lang-ko.json`、`lang-ja.json`、`lang-id.json`、`lang-ceb.json`（結構同 `lang-en.json`）。
 - 經文版本：韓 개역한글、日 口語訳、印尼 AYT（CC BY-NC 4.0）、宿霧 ULB（CC BY-SA 4.0）；使用時請保留出處標示。
-- 52 週課程**按週逐批翻譯**：`<l>-s1..s4.json` 只收已翻好的週；未翻的週自動以 `en-s*.json` 後備（`loadWeek` 標記 `_fb`），朗讀該週時改用英文聲音。經文取自各語言聖經版本，由 `genweeks.py` 依英文引用自動帶入。已完成：第 1–3 週。
+- 52 週課程**按週逐批翻譯**：`<l>-s1..s4.json` 只收已翻好的週；未翻的週自動以 `en-s*.json` 後備（`loadWeek` 標記 `_fb`），朗讀該週時改用英文聲音。經文取自各語言聖經版本，由 `genweeks.py` 依英文引用自動帶入。已完成：第 1–52 週（韓、日、印尼、宿霧文皆為 AI 翻譯，宿霧文尤其建議母語者校閱；日文與印尼文聖經資料缺詩篇 63:6，該處暫以前一節代替）。
 - 小智與工具箱（GXA／XZ2）對新語言暫以英文介面運作，並依 `xzSystem` 指示以該語言回答。
 - 朗讀：ko-KR-InJoon／ja-JP-Keita／id-ID-Ardi；宿霧語暫用 fil-PH-Angelo（菲律賓語聲音）。
